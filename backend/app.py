@@ -17,7 +17,7 @@ SAMPLE_CITIES = {
         "city": "Chennai", "country": "IN", "temp": 31.2, "feels_like": 34.1,
         "humidity": 68, "wind_kmh": 14.0, "uv_index": 7, "aqi": "Moderate (64)",
         "visibility_km": 9.5, "pressure_hpa": 1011, "sunrise": "06:18 AM", "sunset": "05:52 PM",
-        "description": "Partly Cloudy", "theme": "cloudy", "image": "/images/weather-cloudy.jpg",
+        "description": "Partly Cloudy", "theme": "cloudy", "image": "./images/weather-cloudy.jpg",
         "hourly": [
             {"time": "12 PM", "temp": 31, "cond": "⛅"},
             {"time": "3 PM", "temp": 32, "cond": "🌤️"},
@@ -37,7 +37,7 @@ SAMPLE_CITIES = {
         "city": "Coimbatore", "country": "IN", "temp": 27.4, "feels_like": 28.0,
         "humidity": 58, "wind_kmh": 11.2, "uv_index": 6, "aqi": "Good (38)",
         "visibility_km": 10.0, "pressure_hpa": 1014, "sunrise": "06:31 AM", "sunset": "06:04 PM",
-        "description": "Clear Golden Sky", "theme": "sunny", "image": "/images/weather-sunny.jpg",
+        "description": "Clear Golden Sky", "theme": "sunny", "image": "./images/weather-sunny.jpg",
         "hourly": [
             {"time": "12 PM", "temp": 27, "cond": "☀️"},
             {"time": "3 PM", "temp": 29, "cond": "☀️"},
@@ -57,7 +57,7 @@ SAMPLE_CITIES = {
         "city": "Bengaluru", "country": "IN", "temp": 24.0, "feels_like": 24.2,
         "humidity": 76, "wind_kmh": 16.5, "uv_index": 4, "aqi": "Good (42)",
         "visibility_km": 7.2, "pressure_hpa": 1015, "sunrise": "06:35 AM", "sunset": "05:59 PM",
-        "description": "Light Rain Showers", "theme": "rain", "image": "/images/weather-rain.jpg",
+        "description": "Light Rain Showers", "theme": "rain", "image": "./images/weather-rain.jpg",
         "hourly": [
             {"time": "12 PM", "temp": 24, "cond": "🌦️"},
             {"time": "3 PM", "temp": 23, "cond": "🌧️"},
@@ -77,7 +77,7 @@ SAMPLE_CITIES = {
         "city": "Mumbai", "country": "IN", "temp": 30.1, "feels_like": 33.4,
         "humidity": 72, "wind_kmh": 19.0, "uv_index": 8, "aqi": "Moderate (78)",
         "visibility_km": 8.5, "pressure_hpa": 1012, "sunrise": "07:03 AM", "sunset": "06:06 PM",
-        "description": "Sunny Sea Breeze", "theme": "sunny", "image": "/images/weather-sunny.jpg",
+        "description": "Sunny Sea Breeze", "theme": "sunny", "image": "./images/weather-sunny.jpg",
         "hourly": [
             {"time": "12 PM", "temp": 30, "cond": "☀️"},
             {"time": "3 PM", "temp": 31, "cond": "☀️"},
@@ -97,7 +97,7 @@ SAMPLE_CITIES = {
         "city": "London", "country": "GB", "temp": 11.3, "feels_like": 9.4,
         "humidity": 82, "wind_kmh": 21.0, "uv_index": 2, "aqi": "Good (28)",
         "visibility_km": 6.4, "pressure_hpa": 1004, "sunrise": "08:02 AM", "sunset": "03:54 PM",
-        "description": "Misty Rain & Clouds", "theme": "rain", "image": "/images/weather-rain.jpg",
+        "description": "Misty Rain & Clouds", "theme": "rain", "image": "./images/weather-rain.jpg",
         "hourly": [
             {"time": "12 PM", "temp": 11, "cond": "🌧️"},
             {"time": "3 PM", "temp": 10, "cond": "🌧️"},
@@ -166,7 +166,7 @@ def get_weather():
                 "sunset": "06:00 PM",
                 "description": desc,
                 "theme": theme,
-                "image": f"/images/weather-{theme}.jpg",
+                "image": f"./images/weather-{theme}.jpg",
                 "hourly": [],
                 "forecast": [],
                 "units": units,

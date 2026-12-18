@@ -1,0 +1,40 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b111a;
+  --card: #111a27;
+  --line: #1f2c3f;
+  --text: #e8eef7;
+  --muted: #93a3b8;
+  --accent: #2ee6c5;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, -apple-system, sans-serif; }
+.container { max-width: 900px; margin: 0 auto; padding: 28px 18px; }
+.topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 18px; }
+.eyebrow { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+h1 { margin: 4px 0 0; font-size: 32px; }
+
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-bottom: 16px; }
+.search-row { display: flex; gap: 10px; }
+input { flex: 1; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; color: var(--text); font: inherit; }
+button { cursor: pointer; font: inherit; border-radius: 10px; border: 1px solid var(--line); padding: 9px 14px; background: var(--bg); color: var(--text); }
+.btn-primary { background: var(--accent); color: #06251f; border-color: var(--accent); font-weight: 700; }
+
+.quick-cities { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.chip.active { border-color: var(--accent); color: var(--accent); }
+
+.weather-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; align-items: center; }
+.temp { font-size: 52px; font-weight: 800; line-height: 1.1; margin: 8px 0; }
+.desc { margin: 0 0 6px; color: var(--text); }
+.source { color: var(--muted); }
+.metrics { display: grid; gap: 10px; }
+.metric { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.metric small { display: block; color: var(--muted); font-size: 12px; }
+.metric strong { font-size: 18px; color: var(--accent); }
+.alert { background: rgba(248, 113, 113, 0.14); border-color: #f87171; }
+
+@media (max-width: 680px) {
+  .weather-grid, .search-row { grid-template-columns: 1fr; flex-direction: column; }
+  .temp { font-size: 42px; }
+}

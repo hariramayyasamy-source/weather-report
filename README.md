@@ -2,6 +2,10 @@
 
 Responsive weather dashboard built with **React.js**, **Flask**, **JavaScript**, **HTML5**, and **CSS3**, securely proxying OpenWeatherMap API requests on the backend with React Error Boundaries and mobile-first CSS media queries.
 
+## Live Demo
+- **Vercel:** https://hari-weather-report.vercel.app/
+- **GitHub Pages:** https://hariramayyasamy-source.github.io/weather-report/
+
 ## Features
 - **Secure Flask API Proxy:** Keeps `OPENWEATHER_API_KEY` on the server instead of exposing keys in client JavaScript.
 - **Error Boundaries & Graceful Fallbacks:** React `ErrorBoundary` and clean HTTP error handling prevent UI crashes.
